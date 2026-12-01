@@ -184,16 +184,4 @@ Shop/
 
 The repository includes `UML.pdf`, the original class-diagram document prepared for the course. It is provided as supporting project documentation and may not reflect every detail of the current source code.
 
-## Limitations
-
-This repository preserves the original academic implementation. Keep the following limitations in mind when reviewing or running it:
-
-- **No data persistence:** application data is held in in-memory collections and is lost when the program exits.
-- **No automated test classes:** JUnit 5 is declared as a dependency, but automated tests are not currently included.
-- **Security is not production-ready:** passwords are stored as plain text, and some `toString()` methods include password fields. Do not use real credentials or personal information.
-- **Seller settlement is incomplete:** order confirmation records the shop's commission, but crediting the seller's wallet is not fully implemented.
-- **Inventory handling needs review:** product quantities are reduced when items are added to the cart rather than through a complete checkout and reservation flow.
-- **Input validation and error handling are limited:** unexpected terminal input may cause problems.
-- **Command-line interface only:** there is no graphical interface or database integration.
-
 This project is intended as a learning exercise and not as a secure or production-ready e-commerce application.
