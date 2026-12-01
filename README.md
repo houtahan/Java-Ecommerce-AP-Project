@@ -20,7 +20,6 @@ A command-line online shop simulator developed in Java for an **Advanced Program
 - [Demo accounts](#demo-accounts)
 - [Project structure](#project-structure)
 - [Documentation](#documentation)
-- [Limitations](#limitations)
 
 ## Overview
 
